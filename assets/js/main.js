@@ -286,6 +286,7 @@ if (typeof Vue !== 'undefined' && Vue.version && Vue.version.startsWith('3')) {
             renderCars() {
                 const carsList = document.getElementById('carsList');
                 
+                
                 if (this.cars.length === 0) {
                     carsList.innerHTML = `<div class="placeholder-message">Нет добавленных транспортных средств</div>`;
                     return;
