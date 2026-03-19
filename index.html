@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <link rel="stylesheet" href="assets/main.css">
+    <!-- Подключаем шрифт Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app" id="app">
+    <div class="header">
+        <h1>НАЗВАНИЕ ПРИЛ</h1>
+        <button class="add-button" id="showFormBtn">+</button>
+    </div>
+
+    <!-- Форма добавления новой машины -->
+    <div class="add-form" id="addForm">
+        <input type="text" id="carNameInput" placeholder="Модель / название" autocomplete="off">
+        <input type="text" id="carNumberInput" placeholder="номер" autocomplete="off">
+        <div class="form-actions">
+            <button class="save" id="saveCarBtn">Добавить</button>
+            <button class="cancel" id="cancelFormBtn">Отмена</button>
+        </div>
+    </div>
+
+    <!-- Список карточек автомобилей -->
+    <div class="cars-list" id="carsList"></div>
+    
+
+<!-- Подключение Vue (не трогаем) -->
+<script src="assets/js/vue.global.js"></script>
+<!-- Основной скрипт приложения -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>

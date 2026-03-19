@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #000000;
+    color: #1e293b;
+    line-height: 1.4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: 390px; /* Стандартная ширина iPhone 12/13/14 */
+    margin: 0 auto;
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 16px 16px 20px;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.02);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 0;
+}
+
+.header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #0f172a;
+}
+
+.add-button {
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    background: #ffffff;
+    border: none;
+    font-size: 28px;
+    color: #3b82f6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 4px;
+}
+
+.add-button:active {
+    background: #f8fafc;
+    transform: scale(0.95);
+}
+
+/* Форма добавления */
+.add-form {
+    background: white;
+    border-radius: 24px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.02);
+    display: none;
+}
+
+.add-form.visible {
+    display: block;
+}
+
+.add-form input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    background: #f8fafc;
+}
+
+.add-form input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: white;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.form-actions button {
+    flex: 1;
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.form-actions .save {
+    background: #3b82f6;
+    color: white;
+}
+
+.form-actions .cancel {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.form-actions button:active {
+    opacity: 0.7;
+}
+
+/* Список карточек */
+.cars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Карточка */
+.car-card {
+    background: white;
+    border-radius: 24px;
+    padding: 20px 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+    transition: transform 0.1s;
+}
+
+.car-card:active {
+    transform: scale(0.99);
+}
+
+/* Основная информация */
+.car-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.car-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.car-number {
+    font-family: 'Inter', monospace;
+    font-size: 17px;
+    font-weight: 600;
+    background: #f1f5f9;
+    padding: 6px 14px;
+    border-radius: 40px;
+    letter-spacing: 0.5px;
+    color: #1e293b;
+}
+
+/* Блок доступных проездов */
+.trip-counter {
+    background: #e6f7e6;
+    color: #2e7d32;
+    padding: 12px 18px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.trip-counter span {
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+/* История */
+.history-section {
+    margin-top: 8px;
+}
+
+.history-title {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.history-list {
+    list-style: none;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 15px;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-date {
+    color: #334155;
+    font-weight: 500;
+}
+
+.history-type {
+    font-weight: 600;
+}
+
+.history-type.arrival {
+    color: #10b981;
+}
+
+.history-type.departure {
+    color: #f59e0b;
+}
+
+.empty-history {
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px;
+    font-size: 15px;
+    border: 1px dashed #e2e8f0;
+    border-radius: 16px;
+}
+
+/* Пласхолдер для пустого списка */
+.placeholder-message {
+    background: white;
+    border-radius: 24px;
+    padding: 60px 20px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+    border: 1px dashed #e2e8f0;
+}
+
+/* Адаптация для маленьких экранов */
+@media (max-width: 360px) {
+    .app {
+        max-width: 100%;
+        padding: 12px 12px 16px;
+    }
+    
+    .car-title {
+        font-size: 16px;
+    }
+    
+    .car-number {
+        font-size: 15px;
+        padding: 5px 10px;
+    }
+    
+    .trip-counter {
+        padding: 10px 14px;
+        font-size: 15px;
+    }
+    
+    .trip-counter span {
+        font-size: 20px;
+    }
+}
